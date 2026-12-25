@@ -1,0 +1,12 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+target/
+dist/
+local.properties
+app/src/main/jniLibs/
+*.keystore
+*.jks
+*.p12
+key.properties

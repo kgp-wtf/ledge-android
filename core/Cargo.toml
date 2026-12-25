@@ -1,0 +1,21 @@
+[package]
+name = "ledge_core"
+version = "0.1.0"
+edition = "2021"
+description = "The file code of Ledge for Android"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+flate2 = { version = "1.1", default-features = false, features = ["rust_backend"] }
+jni = "0.21"
+libc = "0.2"
+zip = { version = "2.6", default-features = false, features = ["deflate-flate2", "deflate64", "flate2"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true

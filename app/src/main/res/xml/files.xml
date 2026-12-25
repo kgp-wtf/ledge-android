@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:tools="http://schemas.android.com/tools">
+    <!-- Shared storage and SD cards. -->
+    <root-path name="storage" path="storage/" tools:ignore="UnusedAttribute" />
+    <!-- Files out of a ZIP that are being looked at. -->
+    <cache-path name="opened" path="opened/" />
+</paths>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The folder with the ledge's L, in one colour, on the 108dp icon canvas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M33,32 H46 C50,32 50,36 54,36 H75 A4,4 0 0,1 79,40 V41 H29 V36 A4,4 0 0,1 33,32 Z" />
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M29,45 H41 V60 A4,4 0 0,0 45,64 H79 L75.5,73 A5,5 0 0,1 71,76 H34 A5,5 0 0,1 29,71 Z" />
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M45,45 H76 A3,3 0 0,1 79,48 V60 H47 A2,2 0 0,1 45,58 Z" />
+</vector>
